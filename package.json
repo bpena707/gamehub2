@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^4.29.3",
+    "@clerk/nextjs": "^6.38.1",
     "@clerk/themes": "^1.7.9",
     "@livekit/components-react": "^1.5.3",
     "@prisma/client": "^5.9.1",
@@ -31,7 +31,7 @@
     "livekit-client": "^1.15.12",
     "livekit-server-sdk": "^2.0.3",
     "lucide-react": "^0.311.0",
-    "next": "^14.1.0",
+    "next": "^16.1.6",
     "next-themes": "^0.2.1",
     "query-string": "^8.1.0",
     "react": "^18.2.0",
